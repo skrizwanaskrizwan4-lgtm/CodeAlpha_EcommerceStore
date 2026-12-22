@@ -1,0 +1,29 @@
+
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #f2f2f2;
+}
+
+h1 {
+    background: blue;
+    color: white;
+    padding: 20px;
+}
+
+.product {
+    background: white;
+    padding: 25px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+button {
+    background: green;
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
